@@ -10,3 +10,6 @@ This lesson plan aims to introduce middle school students to fundamental concept
 
 ### Phishing Detection
 An interactive example will be used to demonstrate how to identify phishing attempts. Students will be presented with various email and message scenarios and asked to identify suspicious elements, such as unusual sender addresses, generic greetings, urgent language, and requests for personal information. This hands-on activity will help them develop critical thinking skills to protect themselves from online scams.
+
+### Digital Footprints
+The concept of a digital footprint will be refined to emphasize its permanence and impact. Students will explore how their online activities, including social media posts, comments, and shared information, contribute to their digital identity. Discussions will cover the implications of a positive versus negative digital footprint on future opportunities and personal reputation. Practical tips for managing and minimizing their digital footprint will also be provided.
